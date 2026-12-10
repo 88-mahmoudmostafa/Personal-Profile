@@ -319,3 +319,15 @@ footer {
     border-radius: 15px;
     padding: 5px 12px;
 }
+.project-technologies .a1{
+    color:#944848;
+}
+.project-technologies .a2{
+    color: rgb(151, 165, 22);
+}
+.project-technologies .a3{
+    color: rgb(94, 94, 199);
+}
+.project-technologies .a4{
+    color: #7362d1;
+}
