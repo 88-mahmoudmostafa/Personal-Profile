@@ -1,37 +1,61 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mahmoud Mostafa | Portfolio</title>
+
     <link rel="stylesheet" href="index.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
     <!-- Navbar -->
     <nav class="navbar">
-        <a href="#about" class="logo">Mahmoud<span>.</span></a>
+
+        <a href="#about" class= "logo  active" data-en="Mahmoud" data-ar="محمود">Mahmoud<span>.</span></a>
 
         <div class="nav-links">
-            <a href="#about" class="active">About</a>
-            <a href="#projects">Projects</a>
+            <a href="#about" class="active" data-en="About" data-ar="نبذة عني">About</a>
+            <a href="#projects" data-en="Projects" data-ar="مشاريعي">Projects</a>
         </div>
+
+        <!-- Language Button -->
+        <button class="language-btn" id="languageBtn" type="button">
+            العربية 🇪🇬
+        </button>
+
     </nav>
+
 
     <!-- About Section -->
     <section class="about" id="about">
 
         <div class="about-content">
-            <span class="welcome">WELCOME TO MY PORTFOLIO</span>
 
-            <h1>Hi, I'm <span>Mahmoud Mostafa</span></h1>
+            <span class="welcome"
+                  data-en="WELCOME TO MY PORTFOLIO"
+                  data-ar="مرحباً بك في معرض أعمالي">
+                WELCOME TO MY PORTFOLIO
+            </span>
 
-            <h2>Full Stack Developer</h2>
+            <h1 data-en-html='Hi, I&apos;m <span>Mahmoud Mostafa</span>'
+                data-ar-html='مرحباً، أنا <span>محمود مصطفى</span>'>
+                Hi, I'm <span>Mahmoud Mostafa</span>
+            </h1>
 
-            <p>
+            <h2 data-en="Full Stack Developer"
+                data-ar="مطور ويب متكامل">
+                Full Stack Developer
+            </h2>
+
+            <p data-en="I'm Mahmoud Mostafa, 22 years old, a fourth-year student at the Faculty of Commerce, Systems Department. I am passionate about web development and creating modern, responsive, and user-friendly websites. I enjoy learning new technologies, solving problems, and turning creative ideas into real projects. I use AI tools to assist in building and developing web applications and implementing new features. I also leverage AI to understand code, debug errors, and improve solutions while reviewing and testing my work."
+               data-ar="أنا محمود مصطفى، أبلغ من العمر 22 عاماً، طالب بالفرقة الرابعة بكلية التجارة، قسم نظم المعلومات. أنا شغوف بتطوير الويب وإنشاء مواقع حديثة ومتجاوبة وسهلة الاستخدام. أحب تعلم التقنيات الجديدة وحل المشكلات وتحويل الأفكار الإبداعية إلى مشاريع حقيقية. أستخدم أدوات الذكاء الاصطناعي للمساعدة في بناء وتطوير تطبيقات الويب وتنفيذ الميزات الجديدة. كما أستخدم الذكاء الاصطناعي لفهم الأكواد واكتشاف الأخطاء وتحسين الحلول، مع مراجعة واختبار عملي بنفسي.">
+
                 I'm Mahmoud Mostafa, 22 years old, a fourth-year
                 student at the Faculty of Commerce, Systems Department.
 
@@ -40,83 +64,186 @@
 
                 I enjoy learning new technologies, solving problems,
                 and turning creative ideas into real projects.
+
+                <br><br>
+
+                I use AI tools to assist in building and developing
+                web applications and implementing new features.
+
+                <br><br>
+
+                I also leverage AI to understand code, debug errors,
+                and improve solutions while reviewing and testing my work.
             </p>
 
-            <a href="#projects" class="main-btn">Explore My Projects</a>
+            <a href="#projects"
+               class="main-btn"
+               data-en="Explore My Projects"
+               data-ar="استكشف مشاريعي">
+                Explore My Projects
+            </a>
+
         </div>
 
         <div class="about-image">
             <div class="image-circle">
-                <img src="image/WhatsApp Image 2026-03-28 at 12.05.29 AM.jpeg" alt="Mahmoud Mostafa">
+                <img src="image/mahmoud list.jpeg"
+                     alt="Mahmoud Mostafa"
+                     data-en-alt="Mahmoud Mostafa"
+                     data-ar-alt="محمود مصطفى">
             </div>
         </div>
 
     </section>
 
+
     <!-- Projects Section -->
     <section class="projects" id="projects">
 
         <div class="section-title">
-            <span>MY WORK</span>
-            <h2>My Projects</h2>
-            <p>Some of the projects I have worked on.</p>
+
+            <span data-en="MY WORK" data-ar="أعمالي">
+                MY WORK
+            </span>
+
+            <h2 data-en="My Projects" data-ar="مشاريعي">
+                My Projects
+            </h2>
+
+            <p data-en="Some of the projects I have worked on."
+               data-ar="بعض المشاريع التي قمت بالعمل عليها.">
+                Some of the projects I have worked on.
+            </p>
+
         </div>
+
 
         <div class="projects-container">
 
+            <!-- Project 1 -->
             <a href="https://88-mahmoudmostafa.github.io/Product-System-js/"
-               target="_blank" class="project-card">
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-card">
 
                 <div class="project-image">
-                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700" alt="Product Management System">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700"
+                         alt="Product Management System">
                 </div>
 
                 <div class="project-info">
-                    <h3>Product Management System</h3>
-                    <p>A system for managing products and inventory.</p>
-                    <span>View Project ↗</span>
+
+                    <h3 data-en="Product Management System"
+                        data-ar="نظام إدارة المنتجات">
+                        Product Management System
+                    </h3>
+
+                    <p data-en="A system for managing products and inventory."
+                       data-ar="نظام لإدارة المنتجات والمخزون.">
+                        A system for managing products and inventory.
+                    </p>
+
+                    <span data-en="View Project ↗"
+                          data-ar="عرض المشروع ↗">
+                        View Project ↗
+                    </span>
+
                 </div>
             </a>
 
+
+            <!-- Project 2 -->
             <a href="https://88-mahmoudmostafa.github.io/Cashier-System/"
-               target="_blank" class="project-card">
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-card">
 
                 <div class="project-image">
-                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=700" alt="Cashier System">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=700"
+                         alt="Cashier System">
                 </div>
 
                 <div class="project-info">
-                    <h3>Cashier System</h3>
-                    <p>A simple system for sales and transactions.</p>
-                    <span>View Project ↗</span>
+
+                    <h3 data-en="Cashier System"
+                        data-ar="نظام الكاشير">
+                        Cashier System
+                    </h3>
+
+                    <p data-en="A simple system for sales and transactions."
+                       data-ar="نظام بسيط لإدارة المبيعات والمعاملات.">
+                        A simple system for sales and transactions.
+                    </p>
+
+                    <span data-en="View Project ↗"
+                          data-ar="عرض المشروع ↗">
+                        View Project ↗
+                    </span>
+
                 </div>
             </a>
 
+
+            <!-- Project 3 -->
             <a href="https://88-mahmoudmostafa.github.io/Zad/"
-               target="_blank" class="project-card">
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-card">
 
                 <div class="project-image">
-                    <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?w=700" alt="Mini Mart">
+                    <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?w=700"
+                         alt="Mini Mart">
                 </div>
 
                 <div class="project-info">
-                    <h3>Mini Mart</h3>
-                    <p>An online shopping and product browsing project.</p>
-                    <span>View Project ↗</span>
+
+                    <h3 data-en="Mini Mart"
+                        data-ar="ميني ماركت">
+                        Mini Mart
+                    </h3>
+
+                    <p data-en="An online shopping and product browsing project."
+                       data-ar="مشروع للتسوق الإلكتروني وتصفح المنتجات.">
+                        An online shopping and product browsing project.
+                    </p>
+
+                    <span data-en="View Project ↗"
+                          data-ar="عرض المشروع ↗">
+                        View Project ↗
+                    </span>
+
                 </div>
             </a>
 
+
+            <!-- Project 4 -->
             <a href="https://88-mahmoudmostafa.github.io/TO-DO-LIST/"
-               target="_blank" class="project-card">
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-card">
 
                 <div class="project-image">
-                    <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=700" alt="To Do List">
+                    <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=700"
+                         alt="To Do List">
                 </div>
 
                 <div class="project-info">
-                    <h3>To-Do List</h3>
-                    <p>A task management application.</p>
-                    <span>View Project ↗</span>
+
+                    <h3 data-en="To-Do List"
+                        data-ar="قائمة المهام">
+                        To-Do List
+                    </h3>
+
+                    <p data-en="A task management application."
+                       data-ar="تطبيق لإدارة وتنظيم المهام.">
+                        A task management application.
+                    </p>
+
+                    <span data-en="View Project ↗"
+                          data-ar="عرض المشروع ↗">
+                        View Project ↗
+                    </span>
+
                 </div>
             </a>
 
@@ -124,10 +251,17 @@
 
     </section>
 
+
+    <!-- Footer -->
     <footer>
-        <p>© 2026 Mahmoud Mostafa. All Rights Reserved.</p>
+        <p data-en="© 2026 Mahmoud Mostafa. All Rights Reserved."
+           data-ar="© 2026 محمود مصطفى. جميع الحقوق محفوظة.">
+            © 2026 Mahmoud Mostafa. All Rights Reserved.
+        </p>
     </footer>
 
-    <script src="script.js"></script>
+
+    <script src="index.js"></script>
+
 </body>
 </html>

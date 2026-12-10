@@ -311,3 +311,11 @@ footer {
         height: 190px;
     }
 }
+.language-btn{
+    background-color:#00d4ff;
+    color: #000;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    padding: 5px 12px;
+}
