@@ -331,3 +331,138 @@ footer {
 .project-technologies .a4{
     color: #7362d1;
 }
+
+/* =====================================
+   TECHNOLOGIES SECTION
+===================================== */
+
+.technologies {
+    width: 100%;
+    padding: 90px 7%;
+    text-align: center;
+    background: #f8fafc;
+}
+
+.technologies .section-title {
+    margin-bottom: 50px;
+}
+
+.technologies .section-title > span {
+    display: inline-block;
+    color: #2563eb;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.technologies .section-title h2 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+.technologies .section-title p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+.technologies-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.technology-item {
+    min-height: 175px;
+    padding: 25px 15px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.05);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.technology-item i {
+    font-size: 65px;
+    line-height: 1;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.technology-item span {
+    font-size: 17px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.technology-item:hover {
+    transform: translateY(-10px);
+    border-color: #2563eb;
+    box-shadow: 0 15px 30px rgba(37, 99, 235, 0.13);
+}
+
+.technology-item:hover i {
+    transform: scale(1.15);
+}
+
+/* =====================================
+   TECHNOLOGIES RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .technologies {
+        padding: 65px 5%;
+    }
+
+    .technologies .section-title h2 {
+        font-size: 28px;
+    }
+
+    .technologies-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .technology-item {
+        min-height: 145px;
+        padding: 20px 10px;
+    }
+
+    .technology-item i {
+        font-size: 55px;
+    }
+
+    .technology-item span {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .technologies-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .technology-item i {
+        font-size: 45px;
+    }
+
+    .technology-item span {
+        font-size: 13px;
+    }
+}
